@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather & Air Quality Dashboard</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Global Weather & Air Quality</h1>
+
+    <div class="search-box">
+        <input type="text" id="city-input" placeholder="Enter city name...">
+        <button id="search-btn">Search</button>
+    </div>
+
+    <div id="error-msg" class="error"></div>
+
+    <div id="city-image-container">
+        <img id="city-image" src="" alt="City Image" style="display:none; width: 100%; max-height: 300px; border-radius: 8px; margin-bottom: 20px;">
+    </div>
+
+    <div class="dashboard">
+        <div id="map"></div>
+        
+        <div class="info-panel">
+            <h2 id="city-name">Select a city</h2>
+            <div class="grid">
+                <div class="card"><strong>Temperature</strong><p id="temp">-</p></div>
+                <div class="card"><strong>Conditions</strong><p id="condition">-</p></div>
+                <div class="card"><strong>Air Quality (AQI)</strong><p id="aqi">-</p></div>
+                <div class="card"><strong>Humidity</strong><p id="humidity">-</p></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
