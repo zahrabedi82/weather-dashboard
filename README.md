@@ -3,6 +3,8 @@
 
 A responsive weather dashboard that provides real-time weather information and air quality data for any city worldwide.
 
+🔗 **Live Demo:** weather-dashboard-zahra21.vercel.app
+
 ## ✨ Features
 
 - 🌍 Search weather by city name
